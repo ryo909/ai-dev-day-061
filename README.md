@@ -1,42 +1,40 @@
-# ai-dev-exp-template
+# Day061 — すきま家事差し込み盤
 
-Vite-based single-page template for `ai-dev-day-XXX` repositories.
+> 短い空き時間に入る家事を決めやすくするためのツールです。
+>
+> Complexity Tier: small
+>
+> Selected Components: none
+>
+> Family / Mechanic: gap_chore_slotting / fit_pack
+>
+> Input -> Output: task_cards -> fit_combo_board
+>
+> Audience Promise: 今やる家事の組み合わせがすぐ決まる。
 
-## Required meta.json fields
+## 使い方
 
-- `day` (e.g. `Day001`)
-- `title`
-- `description`
-- `genre`
-- `theme`
-- `story_summary`
+このツールでできること
+短い空き時間に入る家事を決めやすくするためのツールです。
 
-## Theme behavior
+こんな時に使います
+出発前や夕食前に何を片づけるか迷う時に使います。
 
-- `src/themes.js` defines 8 visual themes.
-- Runtime applies `meta.json.theme` using CSS variables.
-- Day repos should set `theme` with a day-seeded deterministic selector.
+使い方
+1. 空き時間を入れる
+2. 家事を足す
+3. 入る組み合わせを見る
 
-## Component Packs (tiered build)
+## Story
 
-- Template reads `complexity_tier` / `selected_components` from `meta.json`.
-- `selected_components` is missing: runs as small tier baseline with all packs OFF.
-- Unknown component names are ignored safely.
-- Each pack can be toggled independently and app core flow still works.
+- [制作ストーリー](./STORY.md)
+- Complexity hint: Implement the locked brief with one clear hero interaction and keep the main screenshot readable.
+- Publish hook: 家事ごとの所要時間と場所を自分で足すと、今の空き時間に入る組み合わせだけが残る。
 
-Supported packs:
+## Demo
 
-- `reason_panel`
-- `sample_inputs`
-- `local_storage`
-- `comparison_view`
-- `history_panel`
-- `export_suite`
-- `step_ui`
+🌐 [GitHub Pages](https://ryo909.github.io/ai-dev-day-061/)
 
-### Quality/Fallback integration
+---
 
-- Every pack root includes `data-quality-marker="<pack_name>"` for evaluator detection.
-- Runtime manifest is published to `window.__COMPONENT_PACKS__` and script node `#componentPackManifest`.
-- Static fallback manifest exists at `public/component-pack-manifest.json`.
-- Medium/Large can increase visual depth safely by selecting more packs without changing core logic.
+Day061 / #100日開発
