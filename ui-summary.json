@@ -1,11 +1,11 @@
 {
   "title": "すきま家事差し込み盤",
   "archetype": "fit_pack",
-  "interaction_model": "structured_multi_field",
-  "primary_layout": "two_column_workbench",
-  "result_presentation_style": "stacked_result_cards",
-  "palette_motif": "neutral slate / white",
-  "main_cta": "サンプルで試す",
-  "intro_variant": "generic",
-  "ui_variant": "generic"
+  "interaction_model": "edit_duration_rows_against_minutes",
+  "primary_layout": "minute_budget_with_fit_and_overflow_lanes",
+  "result_presentation_style": "fit_pack_and_later_stack",
+  "palette_motif": "すきまミント",
+  "main_cta": "18分の空き時間で試す",
+  "intro_variant": "chore_pack",
+  "ui_variant": "chore"
 }
